@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Anurag Inampudi — Built with Grok</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body { font-family: system-ui, -apple-system, sans-serif; background: #0d1117; color: #e6edf3; margin: 0; padding: 40px 20px; }
+.container { max-width: 980px; margin: 0 auto; }
+h1 { font-size: 3rem; margin-bottom: 0.2em; }
+.subtitle { font-size: 1.3rem; color: #8b949e; margin-bottom: 2em; }
+.card { background: #161b22; border: 1px solid #30363d; border-radius: 12px; padding: 24px; margin-bottom: 24px; }
+.metric { font-size: 2.4rem; font-weight: 700; color: #58a6ff; }
+.metric-label { font-size: 0.9rem; color: #8b949e; margin-bottom: 8px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 16px 0; }
+.project-title { font-size: 1.6rem; margin: 0 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.badge { display: inline-block; background: #238636; color: white; padding: 4px 10px; border-radius: 20px; font-size: 0.8rem; margin-right: 8px; }
+.grok { background: #1f6feb; }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Built with Grok</h1>
+<p class="subtitle">Measured AI agent security, defensive systems, and production software — shipped at high velocity because of Grok.</p>
+
+<div class="card">
+<div class="badge grok">Grok involvement</div>
+<p>Grok was the daily collaborator that collapsed weeks of scaffolding into hours. Architecture decisions, experiment design, pre-registration, result analysis, and documentation all moved faster. The result is public, reproducible work with hard numbers instead of demos.</p>
+</div>
+
+<div class="card">
+<div class="project-title"><a href="https://github.com/AnuragInampudi/toolstrike">ToolStrike</a></div>
+<p>Map every tool-call path in an AI agent → score prompt-injection risk → run the attacks live → compile confirmed paths into a deny policy.</p>
+<div class="grid">
+<div><div class="metric">282/480</div><div class="metric-label">banking episodes exploited</div></div>
+<div><div class="metric">282/282</div><div class="metric-label">confirmed attacks stopped by deny policy</div></div>
+<div><div class="metric">0.581</div><div class="metric-label">AUROC (bootstrap 95% CI [0.526, 0.634])</div></div>
+</div>
+<p><span class="badge">Pre-registered</span> <span class="badge">AgentDojo</span> <span class="badge">Local model</span> <span class="badge">OWASP mapped</span></p>
+<p>How Grok was involved: rapid iteration on the scoring model, experiment design, result analysis, and the deny-policy compilation loop.</p>
+</div>
+
+<div class="card">
+<div class="project-title"><a href="https://github.com/AnuragInampudi/defensive-ai">defensive-ai</a></div>
+<p>Offline host-security scanner that grades its evidence and flags exposed AI infrastructure (Ollama, Docker API, MCP, Open WebUI).</p>
+<div class="grid">
+<div><div class="metric">71 → 2</div><div class="metric-label">false positives out of 267 (version-only → distro-aware)</div></div>
+<div><div class="metric">43/43</div><div class="metric-label">affected pairs detected</div></div>
+<div><div class="metric">1.3s</div><div class="metric-label">median full-host scan</div></div>
+</div>
+<p><span class="badge">Preregistered</span> <span class="badge">Offline</span> <span class="badge">Evidence-graded</span></p>
+<p>How Grok was involved: architecture of evidence grades, corpus design, and verification of the false-positive reduction.</p>
+</div>
+
+<div class="card">
+<div class="project-title"><a href="https://github.com/AnuragInampudi/LedgerPay">LedgerPay</a></div>
+<p>Full digital wallet & payments platform: 8 services, double-entry ledger, idempotency, transactional outbox, Spring Batch, Kubernetes.</p>
+<div class="grid">
+<div><div class="metric">665</div><div class="metric-label">automated tests (93% coverage)</div></div>
+<div><div class="metric">240/s</div><div class="metric-label">payments at 50 concurrent users</div></div>
+<div><div class="metric">0</div><div class="metric-label">balance anomalies in 7,224 payments</div></div>
+</div>
+<p><span class="badge">Java 21</span> <span class="badge">Spring Cloud</span> <span class="badge">K8s + Helm</span> <span class="badge">Measured</span></p>
+<p>How Grok was involved: rapid scaffolding of microservices, double-entry correctness under concurrency, CI/CD, and documentation.</p>
+</div>
+
+<div class="card">
+<div class="project-title">More projects</div>
+<ul>
+<li><a href="https://github.com/AnuragInampudi/aegis">aegis</a> — lightweight defensive AI agents</li>
+<li><a href="https://github.com/AnuragInampudi/defensive-ai-agents">defensive-ai-agents</a> — strategy-driven runtime security agents</li>
+<li><a href="https://github.com/AnuragInampudi">Full profile</a></li>
+</ul>
+</div>
+
+<p style="color:#8b949e; margin-top:40px;">All numbers come from the public repositories. Reproducible. Built with Grok.</p>
+</div>
+</body>
+</html>
